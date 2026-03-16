@@ -1,0 +1,15 @@
+Proceso edades2
+	Definir Num Como Entero;
+	Escribir "Escribe un numero" ;
+	leer Num;
+	si num > 10 Entonces
+		Escribir " El numero es mayor ";
+	SiNo
+		si Num = 10 Entonces
+			Escribir "Es igual ", Num;
+		SiNo
+			Escribir "Es menor a 10";
+		FinSi
+	FinSi
+	
+FinProceso
